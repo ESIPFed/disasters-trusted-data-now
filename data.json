@@ -13,10 +13,9 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 0,
-    "accessibilityError": "Connection Error"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "Global Disaster Alert and Coordination System (GDACS)",
@@ -33,7 +32,7 @@
     "active": true,
     "type": "earthquake",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -51,8 +50,8 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 202
   },
   {
     "name": "U.S. Drought Monitor",
@@ -69,7 +68,7 @@
     "active": true,
     "type": "drought",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -87,8 +86,8 @@
     "active": true,
     "type": "wildfire",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 202
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "USGS Earthquake Catalog API",
@@ -104,9 +103,10 @@
     "public": true,
     "active": true,
     "type": "earthquake",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 0,
+    "accessibilityError": "Connection Error"
   },
   {
     "name": "OpenTopography - High Resolution Topography Datasets",
@@ -126,7 +126,7 @@
       "wildfire"
     ],
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 400,
     "accessibilityError": "HTTP 400"
   },
@@ -153,7 +153,7 @@
       "extreme-weather"
     ],
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -178,7 +178,7 @@
       "extreme-weather"
     ],
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -196,7 +196,7 @@
     "active": true,
     "type": "wildfire",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Connection Error"
   },
@@ -214,10 +214,9 @@
     "public": true,
     "active": true,
     "type": "wildfire",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 403,
-    "accessibilityError": "HTTP 403"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "ReliefWeb API",
@@ -234,7 +233,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -251,9 +250,10 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 403,
+    "accessibilityError": "HTTP 403"
   },
   {
     "name": "Copernicus Emergency Management Service (EMS) – Rapid Mapping",
@@ -270,7 +270,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -288,7 +288,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -306,7 +306,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -324,7 +324,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -342,7 +342,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -360,7 +360,7 @@
     "active": true,
     "type": "earthquake",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -378,7 +378,7 @@
     "active": true,
     "type": "earthquake",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -395,10 +395,9 @@
     "public": true,
     "active": true,
     "type": "earthquake",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 403,
-    "accessibilityError": "HTTP 403"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "EMSC Real-time Earthquake Data",
@@ -415,7 +414,7 @@
     "active": true,
     "type": "earthquake",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -433,7 +432,7 @@
     "active": true,
     "type": "earthquake",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -450,9 +449,10 @@
     "public": true,
     "active": true,
     "type": "extreme-weather",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 403,
+    "accessibilityError": "HTTP 403"
   },
   {
     "name": "IOC Sea Level Station Monitoring Facility",
@@ -469,7 +469,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 403,
     "accessibilityError": "HTTP 403"
   },
@@ -488,7 +488,7 @@
     "active": true,
     "type": "earthquake",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -505,9 +505,10 @@
     "public": true,
     "active": true,
     "type": "extreme-weather",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 404,
+    "accessibilityError": "HTTP 404"
   },
   {
     "name": "USGS Volcano Notification Service (VNS)",
@@ -523,10 +524,9 @@
     "public": true,
     "active": true,
     "type": "extreme-weather",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 404,
-    "accessibilityError": "HTTP 404"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "Smithsonian Global Volcanism Program (GVP)",
@@ -543,7 +543,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -561,7 +561,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -579,7 +579,7 @@
     "active": true,
     "type": "hurricane",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -597,7 +597,7 @@
     "active": true,
     "type": "hurricane",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -615,7 +615,7 @@
     "active": true,
     "type": "hurricane",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -632,10 +632,9 @@
     "public": true,
     "active": true,
     "type": "hurricane",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 403,
-    "accessibilityError": "HTTP 403"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "RSMC Nadi – Fiji Meteorological Service",
@@ -651,9 +650,10 @@
     "public": true,
     "active": true,
     "type": "hurricane",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 403,
+    "accessibilityError": "HTTP 403"
   },
   {
     "name": "NASA FIRMS (MODIS/VIIRS Active Fire)",
@@ -670,7 +670,7 @@
     "active": true,
     "type": "wildfire",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -688,7 +688,7 @@
     "active": true,
     "type": "wildfire",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -706,7 +706,7 @@
     "active": true,
     "type": "wildfire",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -723,10 +723,9 @@
     "public": true,
     "active": true,
     "type": "wildfire",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 0,
-    "accessibilityError": "Connection Error"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "NIFC Open Data",
@@ -742,9 +741,10 @@
     "public": true,
     "active": true,
     "type": "wildfire",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 0,
+    "accessibilityError": "Connection Error"
   },
   {
     "name": "GloFAS – Global Flood Awareness System",
@@ -761,7 +761,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -779,7 +779,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -797,7 +797,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -815,7 +815,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -833,7 +833,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -851,7 +851,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -869,7 +869,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -887,7 +887,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -905,7 +905,7 @@
     "active": true,
     "type": "wildfire",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -923,7 +923,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -940,9 +940,10 @@
     "public": true,
     "active": true,
     "type": "extreme-weather",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 404,
+    "accessibilityError": "HTTP 404"
   },
   {
     "name": "NASA Worldview (EOSDIS)",
@@ -958,10 +959,9 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 404,
-    "accessibilityError": "HTTP 404"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "NASA Earthdata Search",
@@ -978,7 +978,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 403,
     "accessibilityError": "HTTP 403"
   },
@@ -997,7 +997,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1015,7 +1015,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1033,7 +1033,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1051,7 +1051,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1069,7 +1069,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1087,8 +1087,8 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 202
   },
   {
     "name": "WorldPop",
@@ -1105,8 +1105,8 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 202
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "Global Human Settlement Layer (GHSL)",
@@ -1123,7 +1123,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1140,9 +1140,10 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 403,
+    "accessibilityError": "HTTP 403"
   },
   {
     "name": "Microsoft Building Footprints (Open Data)",
@@ -1158,10 +1159,9 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 503,
-    "accessibilityError": "HTTP 503"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "OpenStreetMap (OSM)",
@@ -1178,7 +1178,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1196,7 +1196,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1214,7 +1214,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 403,
     "accessibilityError": "HTTP 403"
   },
@@ -1233,7 +1233,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 403,
     "accessibilityError": "HTTP 403"
   },
@@ -1252,7 +1252,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1269,9 +1269,10 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 403,
+    "accessibilityError": "HTTP 403"
   },
   {
     "name": "HIFLD Open (ArcGIS Hub)",
@@ -1287,10 +1288,9 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 403,
-    "accessibilityError": "HTTP 403"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "US National Flood Hazard Layer (NFHL)",
@@ -1306,9 +1306,10 @@
     "public": true,
     "active": true,
     "type": "flood",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 403,
+    "accessibilityError": "HTTP 403"
   },
   {
     "name": "FEMA National Risk Index (NRI)",
@@ -1325,7 +1326,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1343,7 +1344,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1361,7 +1362,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1379,7 +1380,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1397,7 +1398,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1414,9 +1415,10 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 404,
+    "accessibilityError": "HTTP 404"
   },
   {
     "name": "NetBlocks Internet Observatory",
@@ -1433,7 +1435,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1451,8 +1453,8 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 202
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "Waze for Cities Data",
@@ -1468,10 +1470,9 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 403,
-    "accessibilityError": "HTTP 403"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "511 SF Bay – Work Zone Data Exchange (WZDx)",
@@ -1488,7 +1489,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1505,10 +1506,9 @@
     "public": true,
     "active": true,
     "type": "extreme-weather",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 404,
-    "accessibilityError": "HTTP 404"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "511 Wisconsin Developers",
@@ -1525,7 +1525,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1543,8 +1543,8 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 202
   },
   {
     "name": "WFP Logistics Cluster – LogIE/Access Maps",
@@ -1560,9 +1560,10 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 404,
+    "accessibilityError": "HTTP 404"
   },
   {
     "name": "WHO Health Emergency Dashboard",
@@ -1579,7 +1580,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1596,10 +1597,9 @@
     "public": true,
     "active": true,
     "type": "other",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 404,
-    "accessibilityError": "HTTP 404"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "CDC/ATSDR Social Vulnerability Index (SVI)",
@@ -1616,7 +1616,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1634,7 +1634,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1652,7 +1652,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1670,7 +1670,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1688,7 +1688,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1706,7 +1706,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1724,7 +1724,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1742,7 +1742,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1760,7 +1760,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1778,7 +1778,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1796,7 +1796,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1814,7 +1814,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1832,7 +1832,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Connection Error"
   },
@@ -1851,7 +1851,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1869,7 +1869,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1887,7 +1887,7 @@
     "active": true,
     "type": "tornado",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1905,7 +1905,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1923,7 +1923,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 403,
     "accessibilityError": "HTTP 403"
   },
@@ -1942,7 +1942,7 @@
     "active": true,
     "type": "other",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1960,7 +1960,7 @@
     "active": true,
     "type": "flood",
     "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 200
   },
   {
@@ -1977,10 +1977,9 @@
     "public": true,
     "active": true,
     "type": "tornado",
-    "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 404,
-    "accessibilityError": "HTTP 404"
+    "accessible": true,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 200
   },
   {
     "name": "NOAA NWS Tornado Warnings (CAP/RSS)",
@@ -1997,7 +1996,7 @@
     "active": true,
     "type": "tornado",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 404,
     "accessibilityError": "HTTP 404"
   },
@@ -2016,7 +2015,7 @@
     "active": true,
     "type": "tornado",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Timeout"
   },
@@ -2034,9 +2033,10 @@
     "public": true,
     "active": true,
     "type": "extreme-weather",
-    "accessible": true,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
-    "accessibilityStatus": 200
+    "accessible": false,
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
+    "accessibilityStatus": 0,
+    "accessibilityError": "Timeout"
   },
   {
     "name": "World Air Quality Index (WAQI)",
@@ -2053,7 +2053,7 @@
     "active": true,
     "type": "extreme-weather",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Timeout"
   },
@@ -2072,7 +2072,7 @@
     "active": true,
     "type": "wildfire",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Timeout"
   },
@@ -2091,7 +2091,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Timeout"
   },
@@ -2110,7 +2110,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Timeout"
   },
@@ -2129,7 +2129,7 @@
     "active": true,
     "type": "other",
     "accessible": false,
-    "lastChecked": "2026-12-18T07:30:47.402846+00:00",
+    "lastChecked": "2026-12-19T07:12:46.660274+00:00",
     "accessibilityStatus": 0,
     "accessibilityError": "Timeout"
   }
