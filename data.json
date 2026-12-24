@@ -69,8 +69,8 @@
     "type": "flood",
     "accessible": false,
     "lastChecked": "2026-12-24T02:41:52.128750+00:00",
-    "accessibilityError": "Connection Error",
-    "accessibilityStatus": 0
+    "accessibilityStatus": 0,
+    "accessibilityError": "Connection Error"
   },
   {
     "name": "Humanitarian Data Exchange (HDX)",
